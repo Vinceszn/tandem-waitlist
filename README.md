@@ -1,114 +1,81 @@
-# Tandem Waitlist Website
+# Tandem Waitlist
 
-A standalone waitlist website for Tandem - a collaboration platform for developers.
-
-## About
-
-This is a static website built with HTML, CSS, and JavaScript that serves as a waitlist page for the Tandem platform. It showcases the product's value proposition, features, and allows users to join the waitlist.
+A React-based waitlist application for the Tandem collaboration platform.
 
 ## Features
 
-- Responsive design that works on all device sizes
-- Interactive waitlist signup form with validation
-- Animated elements for visual appeal
-- Smooth scrolling navigation
-- Modern UI with the Tandem brand colors
-- Functional email submission with Supabase backend
-- Real-time waitlist counter updates
+- Modern React application with responsive design
+- Waitlist signup with email validation
+- Real-time waitlist count using Supabase
+- Responsive design that works on all devices
+
+## Tech Stack
+
+- React
+- Supabase (for backend services)
+- CSS3 with modern styling techniques
 
 ## Getting Started
 
 ### Prerequisites
 
-- A modern web browser
-- Node.js (optional, for local development server)
+- Node.js (v14 or higher)
+- npm or yarn
 
-### Running the Website
+### Installation
 
-#### Method 1: Direct Browser Access
-1. Open `index.html` directly in your browser
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Vinceszn/tandem_waitlist.git
+   ```
 
-#### Method 2: Using a Local Server
-1. Install Node.js if you haven't already
-2. Install serve globally: `npm install -g serve`
-3. Navigate to the project directory
-4. Run: `serve -p 3000`
-5. Open your browser to `http://localhost:3000`
+2. Navigate to the project directory:
+   ```bash
+   cd tandem_waitlist
+   ```
 
-#### Method 3: Using Python (if available)
-1. Navigate to the project directory
-2. Run: `python -m http.server 8000`
-3. Open your browser to `http://localhost:8000`
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-## Supabase Integration
+### Development
 
-This website uses Supabase for backend functionality:
-
-1. Email submissions are stored in a Supabase database
-2. The waitlist counter is updated in real-time from Supabase
-
-To make the website fully functional, you need to:
-
-1. Set up a Supabase project (see `SUPABASE_SETUP.md` for detailed instructions)
-2. Update the Supabase credentials in `js/supabase.js`
-
-### Development Mode
-
-The website works in two modes:
-- **Simulation Mode**: When Supabase is not configured, the website simulates functionality
-- **Production Mode**: When Supabase is properly configured, real data is stored
-
-## Project Structure
-
-```
-waitlist-website/
-├── index.html          # Main HTML file
-├── css/
-│   └── style.css       # Stylesheet
-├── js/
-│   ├── script.js       # JavaScript functionality
-│   └── supabase.js     # Supabase configuration
-├── assets/
-│   ├── favicon.ico     # Website favicon
-│   └── tandem-dashboard.png  # Dashboard screenshot
-├── SUPABASE_SETUP.md   # Supabase setup instructions
-└── README.md           # This file
+To start the development server:
+```bash
+npm start
 ```
 
-## Customization
+The application will be available at http://localhost:3000
 
-To customize the website:
+### Building for Production
 
-1. Update the content in `index.html`
-2. Modify styles in `css/style.css`
-3. Add functionality in `js/script.js`
-4. Configure Supabase credentials in `js/supabase.js`
+To create a production build:
+```bash
+npm run build
+```
 
 ## Deployment
 
-This is a static website that can be deployed to any static hosting service.
+This application is configured for deployment on Vercel. Simply connect your GitHub repository to Vercel and it will automatically deploy on every push to the main branch.
 
-For detailed deployment instructions, see [DEPLOYMENT.md](DEPLOYMENT.md).
+## Environment Variables
 
-Supported platforms include:
-- Vercel (recommended)
-- Netlify
-- GitHub Pages
-- AWS S3
-- Firebase Hosting
+Create a `.env` file in the root directory with the following variables:
 
-## Built With
+```
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Google Fonts (Be Vietnam Pro)
-- Supabase (for backend functionality)
+## Contributing
 
-## Authors
-
-- Tandem Team
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a pull request
 
 ## License
 
-This project is proprietary to Tandem.
+This project is proprietary and confidential.
