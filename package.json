@@ -2,13 +2,14 @@
   "name": "tandem-waitlist",
   "version": "1.0.0",
   "description": "Waitlist website for Tandem - a collaboration platform for developers",
-  "main": "index.html",
+  "main": "src/index.js",
   "type": "module",
   "scripts": {
-    "start": "serve -p 3000",
-    "dev": "serve -p 3000",
-    "build": "echo 'No build step required for static site'",
-    "optimize": "echo 'Optimizing images and minifying assets'",
+    "start": "react-scripts start",
+    "dev": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
     "deploy": "echo 'Deploy to hosting platform'"
   },
   "keywords": [
@@ -20,10 +21,22 @@
   ],
   "author": "Tandem Team",
   "license": "UNLICENSED",
-  "devDependencies": {
-    "serve": "^14.2.0"
-  },
   "dependencies": {
-    "@supabase/supabase-js": "^2.0.0"
+    "@supabase/supabase-js": "^2.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
   }
 }

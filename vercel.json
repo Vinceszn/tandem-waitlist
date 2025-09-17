@@ -2,16 +2,12 @@
   "version": 2,
   "builds": [
     {
-      "src": "index.html",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "api/waitlist.js",
-      "use": "@vercel/node"
-    },
-    {
-      "src": "api/waitlist-count.js",
-      "use": "@vercel/node"
+      "src": "package.json",
+      "use": "@vercel/node",
+      "config": {
+        "buildCommand": "npm run build",
+        "outputDirectory": "build"
+      }
     }
   ],
   "routes": [
@@ -27,10 +23,6 @@
     },
     {
       "src": "/(.*)",
-      "dest": "/public/$1"
-    },
-    {
-      "src": "/",
       "dest": "/index.html"
     }
   ]
