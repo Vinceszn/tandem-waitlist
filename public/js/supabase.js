@@ -1,7 +1,9 @@
 // Supabase configuration
 // Replace these with your actual Supabase project credentials
 const SUPABASE_URL = 'https://bqfjxarerdxebhokifqn.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJxZmp4YXJlcmR4ZWJob2tpZnFuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgxMDc3MjMsImV4cCI6MjA3MzY4MzcyM30.78kVGc4DyAM-oWAZVgpdc9t7guiMc6JcYXQZXIwOXEM';
+// Do NOT store secrets in source. Read from environment at build-time.
+// Vercel and CRA make NEXT_PUBLIC_* env vars available at build time.
+const SUPABASE_ANON_KEY = (typeof process !== 'undefined' && process.env && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) || 'REPLACE_WITH_NEXT_PUBLIC_SUPABASE_ANON_KEY';
 
 // Initialize Supabase client
 const { createClient } = supabase;

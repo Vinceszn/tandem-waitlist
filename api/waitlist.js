@@ -2,7 +2,8 @@ import { createClient } from '@supabase/supabase-js';
 
 // Initialize Supabase client
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://bqfjxarerdxebhokifqn.supabase.co';
-const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJxZmp4YXJlcmR4ZWJob2tpZnFuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgxMDc3MjMsImV4cCI6MjA3MzY4MzcyM30.78kVGc4DyAM-oWAZVgpdc9t7guiMc6JcYXQZXIwOXEM';
+// Read anon key from environment only. Do not fallback to a committed key.
+const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 
 const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
