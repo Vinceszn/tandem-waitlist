@@ -1,0 +1,14 @@
+{
+  "name": "waitlist-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve build -s -l 3000",
+    "build:inspect": "node -e \"const fs=require('fs');console.log('build/ exists:', fs.existsSync('build'));console.log('index.html exists:', fs.existsSync('build/index.html'))\""
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "description": "Static waitlist website ready for deployment to Vercel",
+  "license": "MIT"
+}
