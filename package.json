@@ -1,0 +1,29 @@
+{
+  "name": "tandem-waitlist",
+  "version": "1.0.0",
+  "description": "Waitlist website for Tandem - a collaboration platform for developers",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "start": "serve -p 3000",
+    "dev": "serve -p 3000",
+    "build": "echo 'No build step required for static site'",
+    "optimize": "echo 'Optimizing images and minifying assets'",
+    "deploy": "echo 'Deploy to hosting platform'"
+  },
+  "keywords": [
+    "tandem",
+    "waitlist",
+    "collaboration",
+    "developers",
+    "teams"
+  ],
+  "author": "Tandem Team",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0"
+  }
+}
